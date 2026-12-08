@@ -2,8 +2,8 @@
 Your project's description...
 
 ## Environments
-- Preview: https://main--{repo}--{owner}.aem.page/
-- Live: https://main--{repo}--{owner}.aem.live/
+- Preview: https://main--Uesite--prathiksham-30.aem.page/
+- Live: https://main--Uesite--prathiksham-30.aem.live/
 
 ## Documentation
 
