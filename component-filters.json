@@ -16,7 +16,7 @@
       "cards",
       "columns",
       "fragment",
-      "quote"
+      "label-list"
     ]
   },
   {
@@ -38,6 +38,12 @@
       "image",
       "button",
       "title"
+    ]
+  },
+  {
+    "id": "label-list",
+    "components": [
+      "label"
     ]
   },
   {
