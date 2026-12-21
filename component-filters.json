@@ -29,8 +29,7 @@
   {
     "id": "columns",
     "components": [
-      "column",
-      "card"
+      "column"
     ]
   },
   {
