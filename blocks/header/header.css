@@ -137,6 +137,28 @@ header nav .nav-brand a:any-link {
   gap: 10px;
 }
 
+header nav .nav-brand .nav-wordmark:not(.has-brand-image) {
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+}
+
+header nav .nav-brand .nav-wordmark:not(.has-brand-image)::before {
+  display: inline-flex;
+  flex: 0 0 38px;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: #14221b;
+  box-shadow: inset 0 -3px #ed6d2b;
+  color: #fff;
+  content: 'BT';
+  font-size: 12px;
+  letter-spacing: 0.03em;
+}
+
 header nav .nav-sections {
   grid-area: sections;
   display: none;
@@ -333,6 +355,7 @@ header nav .nav-tools .button-container {
   }
 
   header nav .nav-sections .default-content-wrapper > ul {
+    flex-direction: row;
     justify-content: center;
     gap: clamp(18px, 2vw, 32px);
   }

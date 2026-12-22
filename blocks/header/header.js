@@ -45,6 +45,8 @@ export default async function decorate(block) {
   if (brandLink) {
     brandLink.classList.remove('button', 'primary', 'secondary', 'accent');
     brandLink.closest('.button-container')?.classList.remove('button-container');
+    brandLink.classList.add('nav-wordmark');
+    if (brandLink.querySelector('img')) brandLink.classList.add('has-brand-image');
   }
 
   const navTools = nav.querySelector('.nav-tools');
