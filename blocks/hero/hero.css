@@ -22,6 +22,8 @@
   position: absolute;
   z-index: 0;
   inset: 0;
+  display: flex;
+  overflow: hidden;
 }
 
 .hero .hero-background-image,
@@ -32,8 +34,27 @@
 }
 
 .hero .hero-background-image {
-  position: absolute;
-  inset: 0;
+  flex: 0 0 calc(100% / var(--hero-image-count) + 24px);
+  margin-right: -24px;
+  overflow: hidden;
+}
+
+.hero .hero-background-image:first-child {
+  clip-path: polygon(0 0, 100% 0, calc(100% - 24px) 100%, 0 100%);
+}
+
+.hero .hero-background-image:not(:first-child) {
+  clip-path: polygon(24px 0, 100% 0, calc(100% - 24px) 100%, 0 100%);
+}
+
+.hero .hero-background-image:last-child {
+  clip-path: polygon(24px 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.hero .hero-background[data-image-count='1'] .hero-background-image {
+  flex-basis: 100%;
+  margin-right: 0;
+  clip-path: none;
 }
 
 .hero .hero-background picture {

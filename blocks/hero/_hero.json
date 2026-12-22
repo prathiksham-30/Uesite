@@ -24,8 +24,8 @@
           "component": "reference",
           "valueType": "string",
           "name": "image",
-          "label": "Hero Image",
-          "multi": false
+          "label": "Hero Images",
+          "multi": true
         },
         {
           "component": "text",
@@ -34,16 +34,10 @@
           "label": "Eyebrow"
         },
         {
-          "component": "text",
-          "valueType": "string",
-          "name": "heading",
-          "label": "Heading"
-        },
-        {
           "component": "richtext",
           "name": "text",
           "value": "",
-          "label": "Description and CTA Links",
+          "label": "Heading, Description and CTA Links",
           "valueType": "string"
         }
       ]
