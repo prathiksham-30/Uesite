@@ -22,8 +22,6 @@
   position: absolute;
   z-index: 0;
   inset: 0;
-  display: grid;
-  grid-template-columns: repeat(var(--hero-image-count, 1), minmax(0, 1fr));
 }
 
 .hero .hero-background-image,
@@ -34,16 +32,12 @@
 }
 
 .hero .hero-background-image {
-  min-width: 0;
-  overflow: hidden;
+  position: absolute;
+  inset: 0;
 }
 
 .hero .hero-background picture {
-  position: absolute;
-}
-
-.hero .hero-background-image picture {
-  position: relative;
+  position: static;
 }
 
 .hero .hero-background::after {
